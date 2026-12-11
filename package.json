@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "scripts": {
     "start": "yarn parcel index.html",
-    "build": "yarn parcel build index.html"
+    "build": "yarn parcel build index.html && cp public/_headers dist/_headers"
   },
   "devDependencies": {
     "parcel": "^2.7.0",
