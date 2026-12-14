@@ -2,7 +2,7 @@
 
 Status: approved by the owner on 2026-12-11. Applies to every project of the owner: lucasveloz.com, Musicenter, GoaloZ, my-react and any new one. This is the single entry point; details live in the linked specs. Start every UI task by reading this file.
 
-Canonical copy: `hub/brand/BRAND.md` (`/Users/lucasveloz/LucasVeloz/hub/brand/BRAND.md`). Edit only here, then run `hub/scripts/sync.sh` to propagate to each project's `docs/brand.md` (a managed file; see `hub/docs/04-adoption-plan.md` §Brand). The root `/Users/lucasveloz/LucasVeloz/BRAND.md` keeps the full text for now (other agents read it) but starts with a pointer note to this file; do not edit the root copy, edit here and mirror to the root copy until it is deleted. Never edit a project copy directly.
+Canonical copy: `hub/brand/BRAND.md` in the owner's private workspace. This file is a mirror for this public repository; change the canonical copy first.
 
 ## 0. Approved look (source of truth)
 
@@ -75,7 +75,7 @@ Semantic colours (success/error/warning, data series) are separate from the bran
 6. Add `docs/brand.md` (copy of this file) and mention it in the project's `CLAUDE.md`.
 
 ### Existing project (migration)
-1. Write a plan MD first (token mapping old to new with contrast numbers, what stays semantic, work packages with owned files). Opus plans and reviews, Sonnet implements.
+1. Write a plan MD first (token mapping old to new with contrast numbers, what stays semantic, work packages with owned files).
 2. Introduce tokens as aliases so nothing breaks, switch components package by package, then delete the aliases.
 3. No behaviour changes in a restyle; existing tests pass unchanged.
 4. Ship on a branch; publish only after the owner approves.
