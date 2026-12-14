@@ -56,9 +56,11 @@ Semantic colours (success/error/warning, data series) are separate from the bran
 
 **One global mark for every product (owner decision, 2026-12-11):** the lucasveloz.com v5 sunflower **ring: 21 lens-shaped petals around an OPEN centre of loose seed dots (no dark disc; owner decision, final)** (source: `lucasveloz.com/src/components/PetalRing.astro` and `docs/mockup-v5-amarelo.html`). It is the brand of the owner, not of one product, so GoaloZ, Musicenter, lucasveloz.com and future projects all use the same mark; products are told apart by their wordmark (live Geist 800 text), not by a different symbol. Earlier ideas (Musicenter's 12-petal flower, GoaloZ's half-sunflower "Rising") are archived.
 
-- Colours: petals `--fill` (`#E2A72E` light, `#E3B341` dark); the centre has **no disc and no warm fill**: only the loose seed dots, ink (`#1C1A15`) on light and mustard (`#E3B341`) on dark, directly on the page background. The tint version (`--petal` + `--seed`) is for hero backgrounds only.
-- **One silhouette at every size (owner decision, 2026-12-13):** always the same 21 petals and open centre, never a disc and never a different petal count (the earlier 12-petal small version read as a second logo). Full art above 64 px. From 16 to 64 px only the seeds are simplified (13 larger dots on the same spiral, hidden at 16 px and below) and the petals are slightly wider (1.35x) for legibility.
-- App icon: mark on a square, mustard background with the ink open-centre mark, or dark background for iOS dark; no transparency, no baked-in text.
+- **One geometry everywhere (owner decision, 2026-12-13):** the full art, 21 thin lens petals and the fine seed spiral around an open centre, at every size. There is no optical-size or simplified version, no size switch, no hiding of seeds and no disc. Do not widen petals or enlarge dots for small sizes.
+- **Exactly two colour variants:**
+  - **A, tile:** mustard square `#E2A72E` with the full mark in ink `#1C1A15` (`app-icon.svg`). Used for everything the system or browser shows as an icon: favicon (SVG, ICO, PNG), app icons (iOS light and dark, Android adaptive), apple-touch icon, PWA icons, push notification icon. The Android status badge is a monochrome silhouette of the same art (as are the OS-mandated themed and tinted layers).
+  - **B, transparent:** mustard petals (`--fill`: `#E2A72E` light, `#E3B341` dark) and the full seeds, ink on light and mustard on dark (`mark-light.svg`, `mark-dark.svg`). Used for everything inside pages and apps: header, sidebar, splash, boot screen and loaders, hero, footer, e-mail, Open Graph images.
+- App icon: variant A, no transparency, no baked-in text.
 - Never bake the product name into the mark.
 - Master SVG/PNG files live in `hub/brand/assets/` (see its README); copy from there, never redraw.
 
